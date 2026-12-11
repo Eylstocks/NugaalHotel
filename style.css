@@ -168,12 +168,11 @@ dialog::backdrop{background:rgba(10,14,19,.7)}
 .fac p a{color:var(--amber);font-weight:700}
 
 /* What's nearby */
-.nh{font-size:22px;margin:36px 0 6px}
-.nsub{color:var(--mute);margin:0 0 16px}
-.near{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:14px}
-.near li{position:relative;padding-left:18px;color:var(--mute);font-size:16px}
-.near li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--amber)}
-.near b{display:block;color:var(--ink);font-size:17px}
+.near{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.near li{padding:20px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.near svg{display:block;width:28px;height:28px;color:var(--edge);margin-bottom:10px}
+.near h3{font-size:19px;margin-bottom:4px}
+.near p{margin:0;color:var(--mute);font-size:16px}
 
 /* Menu page */
 .mtabs{position:sticky;top:calc(64px + env(safe-area-inset-top,0px));z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
@@ -197,7 +196,6 @@ main .mask h2{font-size:22px;margin:0 0 16px}
 main .mask h2::after{display:none}
 
 @media (min-width:760px){
-.near{grid-template-columns:repeat(2,1fr);gap:16px 32px}
 .mtabs .wrap{justify-content:center}
 .mpanel:not([hidden]){display:grid;grid-template-columns:1fr 1fr;column-gap:48px;align-items:start}
 .mpanel .mphoto{grid-column:1/-1;aspect-ratio:21/9}
@@ -208,7 +206,7 @@ main .mask h2{margin:0}
 /* Larger screens */
 @media (min-width:400px){.brand{font-size:20px}.brand img{height:40px}.bar .btn{padding:0 16px}}
 @media (min-width:420px){.bar .long{display:inline}}
-@media (min-width:560px){.fac{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:560px){.fac,.near{grid-template-columns:repeat(2,1fr)}.near li:first-child{grid-column:1/-1}}
 @media (min-width:760px){
 .topbar{display:block}
 .dnav{display:flex;gap:6px;margin-left:auto;margin-right:14px}
@@ -222,7 +220,7 @@ a.call[href^="tel:"]{display:none}
 .facts a[href^="tel:"]{pointer-events:none;text-decoration:none}
 .room{grid-template-columns:minmax(0,480px) 1fr;gap:32px;align-items:center}
 .room img,.team img,.about img{aspect-ratio:16/10}
-.fac{grid-template-columns:repeat(3,1fr);gap:18px}
+.fac,.near{grid-template-columns:repeat(3,1fr);gap:18px}
 .g{grid-template-columns:repeat(4,1fr)}
 .team,.about{grid-template-columns:1fr 1fr;gap:36px}
 .facts{grid-template-columns:repeat(2,1fr)}
