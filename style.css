@@ -206,7 +206,7 @@ main .mask h2{margin:0}
 /* Larger screens */
 @media (min-width:400px){.brand{font-size:20px}.brand img{height:40px}.bar .btn{padding:0 16px}}
 @media (min-width:420px){.bar .long{display:inline}}
-@media (min-width:560px){.fac,.near{grid-template-columns:repeat(2,1fr)}.near li:first-child{grid-column:1/-1}}
+@media (min-width:560px){.fac,.near{grid-template-columns:repeat(2,1fr)}}
 @media (min-width:760px){
 .topbar{display:block}
 .dnav{display:flex;gap:6px;margin-left:auto;margin-right:14px}
