@@ -1,0 +1,130 @@
+# NUGAAL HOTEL MENU
+# How to edit:
+#   TAB: starts a new tab (Breakfast, Lunch...). Its photo is images/menu/<tab-name>.jpg
+#        for example "Hot drinks" uses images/menu/hot-drinks.jpg
+#   SECTION: starts a group inside a tab
+#   Item name | price      price in US dollars, numbers only (2, 2.5, 0.8)
+#   NOTE: a small line shown under the section above it
+#   Lines starting with # are ignored.
+
+TAB: Breakfast
+SECTION: Breakfast favourites
+Pancakes with honey | 2
+French toast with honey and fruit | 4
+Waffle with honey and fruit | 4
+Meat liver | 6
+Meat kidney | 5
+Organic Somali canjeero | 2.5
+Organic porridge with honey | 2.5
+SECTION: Eggs the way you like
+Spanish omelette | 4
+Scrambled eggs (shakshuka) | 4
+Plain omelette | 4
+NOTE: All breakfast dishes come with tea and water.
+
+TAB: Lunch
+SECTION: Main dishes
+Suqaar geel | 6.5
+Goat roos | 8.5
+Lamb meat | 8.5
+Fish scallops | 6.5
+Grilled fish fillet | 6.5
+Chinese stir-fried fish | 7
+American classic fish | 8
+NOTE: Served with rice, ugali, pasta or chapati.
+SECTION: Curry dishes
+Fish curry | 6.5
+Chicken curry | 6.5
+Lamb meat curry | 9
+NOTE: Served with rice, ugali, pasta or chapati.
+SECTION: Sides and snacks
+Mashed sweet potatoes | 2.5
+Pasta | 2
+Fish nuggets | 6
+Chicken nuggets | 6
+Fish fingers | 6.5
+Spinach | 2
+Chapati | 2
+Pancake | 2
+Baked beans | 3
+Boiled egg | 1
+Egg wrap | 5
+Chicken legs | 9
+Masala chips | 3.5
+French fries | 3
+Plain ugali | 2
+
+TAB: Dinner
+SECTION: Shawarma
+Chicken shawarma | 4.5
+Fish shawarma | 4.5
+Meat shawarma | 5
+NOTE: Served with fries.
+SECTION: Signature sandwiches
+Meat sandwich | 4
+Chicken sandwich | 4
+Fish sandwich | 4
+SECTION: Classic burgers
+Chicken burger | 5
+Meat burger | 5
+Fish burger | 5
+NOTE: Served with fries.
+SECTION: Soup of the day
+Soup of the day | 2.5
+NOTE: Ask our staff for today's soup.
+SECTION: Salads
+Chicken salad | 4
+Tuna salad | 3.5
+Fish salad | 4
+Garden salad | 2.5
+SECTION: Extras
+Tuna | 2
+Cheese | 0.8
+Bread | 0.5
+Egg | 1
+Honey | 0.5
+Banana | 0.5
+
+TAB: Hot drinks
+SECTION: Tea and coffee
+Black tea | 1.2
+Milk tea | 1.3
+Milk tea with caramel | 1.4
+Café latte | 1.5
+Café latte with caramel | 1.8
+Cappuccino | 1.5
+Cappuccino with caramel | 1.8
+Espresso | 1.2
+Americano | 1.2
+SECTION: Chocolate and caramel
+Hot chocolate | 2
+Hot caramel | 2
+
+TAB: Cold drinks
+SECTION: Iced teas
+Lemon iced tea | 2.5
+Passion lemon iced tea | 2.5
+Peach iced tea | 2.5
+SECTION: Iced coffee and chocolate
+Iced caramel latte | 2.5
+Iced vanilla latte | 2.5
+Iced Americano | 2.5
+Iced chocolate | 2.5
+SECTION: Fresh juices
+Watermelon | 2.5
+Papaya | 2.5
+Sweet melon | 2.5
+Mango | 2.5
+Banana milk | 2.5
+Mango milk | 2.5
+Sweet melon milk | 2.5
+Papaya milk | 2.5
+Strawberry milk cocktail | 2.5
+Fresh orange juice and lemonade | 2.5
+Blended orange juice and lemonade | 2.5
+Karkade (hibiscus) | 2.5
+SECTION: Mojitos
+Mango passion | 2.5
+Cherry | 2.5
+Strawberry | 2.5
+Peach | 2.5
