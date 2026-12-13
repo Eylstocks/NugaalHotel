@@ -1,130 +1,136 @@
-# NUGAAL HOTEL MENU
+# NUGAAL HOTEL MENU (English and Somali)
+# One file for both languages. Change a price once and both menus update.
+#
 # How to edit:
-#   TAB: starts a new tab (Breakfast, Lunch...). Its photo is images/menu/<tab-name>.jpg
+#   TAB: English name | Somali name
+#        Starts a new tab. Its photo is images/menu/<english-name>.jpg
 #        for example "Hot drinks" uses images/menu/hot-drinks.jpg
-#   SECTION: starts a group inside a tab
-#   Item name | price      price in US dollars, numbers only (2, 2.5, 0.8)
-#   NOTE: a small line shown under the section above it
+#   SECTION: English name | Somali name
+#        Starts a group inside a tab
+#   English item name | price | Somali item name
+#        Price in US dollars, numbers only (2, 2.5, 0.8)
+#   NOTE: English note | Somali note
+#        A small line shown under the section above it
 #   Lines starting with # are ignored.
 
-TAB: Breakfast
-SECTION: Breakfast favourites
-Pancakes with honey | 2
-French toast with honey and fruit | 4
-Waffle with honey and fruit | 4
-Meat liver | 6
-Meat kidney | 5
-Organic Somali canjeero | 2.5
-Organic porridge with honey | 2.5
-SECTION: Eggs the way you like
-Spanish omelette | 4
-Scrambled eggs (shakshuka) | 4
-Plain omelette | 4
-NOTE: All breakfast dishes come with tea and water.
+TAB: Breakfast | Quraac
+SECTION: Breakfast favourites | Quraacda la jecel yahay
+Pancakes with honey | 2 | Malawax malab leh
+French toast with honey and fruit | 4 | Rooti Faransiis ah oo malab iyo miro leh
+Waffle with honey and fruit | 4 | Waffle malab iyo miro leh
+Meat liver | 6 | Beer
+Meat kidney | 5 | Kelli
+Organic Somali canjeero | 2.5 | Canjeero Soomaali ah oo dabiici ah
+Organic porridge with honey | 2.5 | Boorash dabiici ah oo malab leh
+SECTION: Eggs the way you like | Ukunta sidaad u jeceshahay
+Spanish omelette | 4 | Omlet Isbaanish ah
+Scrambled eggs (shakshuka) | 4 | Ukun la walaaqay (shakshuka)
+Plain omelette | 4 | Omlet caadi ah
+NOTE: All breakfast dishes come with tea and water. | Quraac kasta waxaa la socda shaah iyo biyo.
 
-TAB: Lunch
-SECTION: Main dishes
-Suqaar geel | 6.5
-Goat roos | 8.5
-Lamb meat | 8.5
-Fish scallops | 6.5
-Grilled fish fillet | 6.5
-Chinese stir-fried fish | 7
-American classic fish | 8
-NOTE: Served with rice, ugali, pasta or chapati.
-SECTION: Curry dishes
-Fish curry | 6.5
-Chicken curry | 6.5
-Lamb meat curry | 9
-NOTE: Served with rice, ugali, pasta or chapati.
-SECTION: Sides and snacks
-Mashed sweet potatoes | 2.5
-Pasta | 2
-Fish nuggets | 6
-Chicken nuggets | 6
-Fish fingers | 6.5
-Spinach | 2
-Chapati | 2
-Pancake | 2
-Baked beans | 3
-Boiled egg | 1
-Egg wrap | 5
-Chicken legs | 9
-Masala chips | 3.5
-French fries | 3
-Plain ugali | 2
+TAB: Lunch | Qado
+SECTION: Main dishes | Cuntooyinka waaweyn
+Suqaar geel | 6.5 | Suqaar geel
+Goat roos | 8.5 | Roos ri'
+Lamb meat | 8.5 | Hilib wan
+Fish scallops | 6.5 | Kalluun scallops
+Grilled fish fillet | 6.5 | Kalluun la dubay
+Chinese stir-fried fish | 7 | Kalluun la shiilay oo Shiinees ah
+American classic fish | 8 | Kalluun Maraykan ah
+NOTE: Served with rice, ugali, pasta or chapati. | Waxaa lagu bixiyaa bariis, ugali, baasto ama sabaayad.
+SECTION: Curry dishes | Kari
+Fish curry | 6.5 | Kari kalluun
+Chicken curry | 6.5 | Kari digaag
+Lamb meat curry | 9 | Kari hilib wan
+NOTE: Served with rice, ugali, pasta or chapati. | Waxaa lagu bixiyaa bariis, ugali, baasto ama sabaayad.
+SECTION: Sides and snacks | Cuntooyin dhinac iyo cunto fudud
+Mashed sweet potatoes | 2.5 | Baradho macaan oo la burburiyay
+Pasta | 2 | Baasto
+Fish nuggets | 6 | Nugget kalluun
+Chicken nuggets | 6 | Nugget digaag
+Fish fingers | 6.5 | Fish fingers (kalluun)
+Spinach | 2 | Isbinaaj
+Chapati | 2 | Sabaayad
+Pancake | 2 | Malawax
+Baked beans | 3 | Digir la dubay
+Boiled egg | 1 | Ukun la kariyay
+Egg wrap | 5 | Rooti ukun ku duuban
+Chicken legs | 9 | Lugaha digaagga
+Masala chips | 3.5 | Baradho masala
+French fries | 3 | Baradho shiilan
+Plain ugali | 2 | Ugali caadi ah
 
-TAB: Dinner
-SECTION: Shawarma
-Chicken shawarma | 4.5
-Fish shawarma | 4.5
-Meat shawarma | 5
-NOTE: Served with fries.
-SECTION: Signature sandwiches
-Meat sandwich | 4
-Chicken sandwich | 4
-Fish sandwich | 4
-SECTION: Classic burgers
-Chicken burger | 5
-Meat burger | 5
-Fish burger | 5
-NOTE: Served with fries.
-SECTION: Soup of the day
-Soup of the day | 2.5
-NOTE: Ask our staff for today's soup.
-SECTION: Salads
-Chicken salad | 4
-Tuna salad | 3.5
-Fish salad | 4
-Garden salad | 2.5
-SECTION: Extras
-Tuna | 2
-Cheese | 0.8
-Bread | 0.5
-Egg | 1
-Honey | 0.5
-Banana | 0.5
+TAB: Dinner | Casho
+SECTION: Shawarma | Shawarma
+Chicken shawarma | 4.5 | Shawarma digaag
+Fish shawarma | 4.5 | Shawarma kalluun
+Meat shawarma | 5 | Shawarma hilib
+NOTE: Served with fries. | Waxaa la socda baradho shiilan.
+SECTION: Signature sandwiches | Sandwichyada gaarka ah
+Meat sandwich | 4 | Sandwich hilib
+Chicken sandwich | 4 | Sandwich digaag
+Fish sandwich | 4 | Sandwich kalluun
+SECTION: Classic burgers | Burger
+Chicken burger | 5 | Burger digaag
+Meat burger | 5 | Burger hilib
+Fish burger | 5 | Burger kalluun
+NOTE: Served with fries. | Waxaa la socda baradho shiilan.
+SECTION: Soup of the day | Maraqa maanta
+Soup of the day | 2.5 | Maraqa maanta
+NOTE: Ask our staff for today's soup. | Shaqaalahayaga weydii maraqa maanta.
+SECTION: Salads | Saladh
+Chicken salad | 4 | Saladh digaag
+Tuna salad | 3.5 | Saladh tuuna
+Fish salad | 4 | Saladh kalluun
+Garden salad | 2.5 | Saladh khudaar
+SECTION: Extras | Waxyaabo dheeri ah
+Tuna | 2 | Tuuna
+Cheese | 0.8 | Farmaajo
+Bread | 0.5 | Rooti
+Egg | 1 | Ukun
+Honey | 0.5 | Malab
+Banana | 0.5 | Muus
 
-TAB: Hot drinks
-SECTION: Tea and coffee
-Black tea | 1.2
-Milk tea | 1.3
-Milk tea with caramel | 1.4
-Café latte | 1.5
-Café latte with caramel | 1.8
-Cappuccino | 1.5
-Cappuccino with caramel | 1.8
-Espresso | 1.2
-Americano | 1.2
-SECTION: Chocolate and caramel
-Hot chocolate | 2
-Hot caramel | 2
+TAB: Hot drinks | Cabbitaan kulul
+SECTION: Tea and coffee | Shaah iyo kafee
+Black tea | 1.2 | Shaah bigays
+Milk tea | 1.3 | Shaah caano leh
+Milk tea with caramel | 1.4 | Shaah caano leh oo karamel ah
+Café latte | 1.5 | Café latte
+Café latte with caramel | 1.8 | Café latte karamel
+Cappuccino | 1.5 | Cappuccino
+Cappuccino with caramel | 1.8 | Cappuccino karamel
+Espresso | 1.2 | Espresso
+Americano | 1.2 | Americano
+SECTION: Chocolate and caramel | Shukulaato iyo karamel
+Hot chocolate | 2 | Shukulaato kulul
+Hot caramel | 2 | Karamel kulul
 
-TAB: Cold drinks
-SECTION: Iced teas
-Lemon iced tea | 2.5
-Passion lemon iced tea | 2.5
-Peach iced tea | 2.5
-SECTION: Iced coffee and chocolate
-Iced caramel latte | 2.5
-Iced vanilla latte | 2.5
-Iced Americano | 2.5
-Iced chocolate | 2.5
-SECTION: Fresh juices
-Watermelon | 2.5
-Papaya | 2.5
-Sweet melon | 2.5
-Mango | 2.5
-Banana milk | 2.5
-Mango milk | 2.5
-Sweet melon milk | 2.5
-Papaya milk | 2.5
-Strawberry milk cocktail | 2.5
-Fresh orange juice and lemonade | 2.5
-Blended orange juice and lemonade | 2.5
-Karkade (hibiscus) | 2.5
-SECTION: Mojitos
-Mango passion | 2.5
-Cherry | 2.5
-Strawberry | 2.5
-Peach | 2.5
+TAB: Cold drinks | Cabbitaan qabow
+SECTION: Iced teas | Shaah qabow
+Lemon iced tea | 2.5 | Shaah qabow oo liin leh
+Passion lemon iced tea | 2.5 | Shaah qabow oo passion iyo liin leh
+Peach iced tea | 2.5 | Shaah qabow oo khoox leh
+SECTION: Iced coffee and chocolate | Kafee iyo shukulaato qabow
+Iced caramel latte | 2.5 | Latte qabow oo karamel ah
+Iced vanilla latte | 2.5 | Latte qabow oo vanilla ah
+Iced Americano | 2.5 | Americano qabow
+Iced chocolate | 2.5 | Shukulaato qabow
+SECTION: Fresh juices | Casiir cusub
+Watermelon | 2.5 | Xabxab
+Papaya | 2.5 | Babaay
+Sweet melon | 2.5 | Qare
+Mango | 2.5 | Cambe
+Banana milk | 2.5 | Muus iyo caano
+Mango milk | 2.5 | Cambe iyo caano
+Sweet melon milk | 2.5 | Qare iyo caano
+Papaya milk | 2.5 | Babaay iyo caano
+Strawberry milk cocktail | 2.5 | Istaroberi iyo caano
+Fresh orange juice and lemonade | 2.5 | Casiir liin macaan iyo lemonade
+Blended orange juice and lemonade | 2.5 | Liin macaan la shiiday iyo lemonade
+Karkade (hibiscus) | 2.5 | Karkade
+SECTION: Mojitos | Mojito
+Mango passion | 2.5 | Mojito cambe iyo passion
+Cherry | 2.5 | Mojito cherry
+Strawberry | 2.5 | Mojito istaroberi
+Peach | 2.5 | Mojito khoox
