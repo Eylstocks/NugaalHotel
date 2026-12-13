@@ -44,11 +44,12 @@ if(document.readyState==="complete"){start()}else{window.addEventListener("load"
 
 /* Gallery photo viewer */
 var figs=document.querySelectorAll(".g figure");
+var SO=document.documentElement.lang==="so";
 var d=document.createElement("dialog");
 if(!figs.length||!d.showModal){return}
 d.id="lb";
-d.setAttribute("aria-label","Photo viewer");
-d.innerHTML='<button type="button" class="lb-btn lb-x" aria-label="Close">&times;</button><button type="button" class="lb-btn lb-p" aria-label="Previous photo">&lsaquo;</button><img alt=""><p></p><button type="button" class="lb-btn lb-n" aria-label="Next photo">&rsaquo;</button>';
+d.setAttribute("aria-label",SO?"Daawade sawirka":"Photo viewer");
+d.innerHTML='<button type="button" class="lb-btn lb-x" aria-label="'+(SO?"Xir":"Close")+'">&times;</button><button type="button" class="lb-btn lb-p" aria-label="'+(SO?"Sawirkii hore":"Previous photo")+'">&lsaquo;</button><img alt=""><p></p><button type="button" class="lb-btn lb-n" aria-label="'+(SO?"Sawirka xiga":"Next photo")+'">&rsaquo;</button>';
 document.body.appendChild(d);
 var im=d.querySelector("img"),cap=d.querySelector("p"),i=0,n=figs.length;
 function show(k){
@@ -62,7 +63,7 @@ each(figs,function(f,k){
 var c=f.querySelector("figcaption");
 f.tabIndex=0;
 f.setAttribute("role","button");
-f.setAttribute("aria-label","Open photo: "+(c?c.textContent:"photo "+(k+1)));
+f.setAttribute("aria-label",(SO?"Fur sawirka: ":"Open photo: ")+(c?c.textContent:(k+1)));
 f.addEventListener("click",function(){open(k)});
 f.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();open(k)}});
 });
