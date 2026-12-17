@@ -42,6 +42,23 @@ hero.addEventListener("mouseleave",function(){hover=false});
 if(document.readyState==="complete"){start()}else{window.addEventListener("load",start)}
 }
 
+/* Room photos: arrows and dots are added here; swiping works without them */
+each(document.querySelectorAll(".rs"),function(box){
+var t=box.querySelector(".rs-t"),c=t.querySelectorAll("img").length,at=0,so=document.documentElement.lang==="so";
+if(c<2){return}
+var mk=function(cls,label,txt){var b=document.createElement("button");b.type="button";b.className="rs-b "+cls;b.setAttribute("aria-label",label);b.textContent=txt;box.appendChild(b);return b};
+var pv=mk("rs-p",so?"Sawirkii hore":"Previous photo","\u2039"),nt=mk("rs-n",so?"Sawirka xiga":"Next photo","\u203a");
+var ds=document.createElement("div");ds.className="rs-d";ds.setAttribute("aria-hidden","true");
+for(var q=0;q<c;q++){ds.appendChild(document.createElement("i"))}
+ds.firstChild.className="on";box.appendChild(ds);
+var to=function(k){t.scrollTo({left:((k+c)%c)*t.clientWidth,behavior:still?"auto":"smooth"})};
+t.addEventListener("scroll",function(){var k=Math.round(t.scrollLeft/t.clientWidth);if(k!==at){at=k;each(ds.children,function(o,z){o.className=z===k?"on":""})}},{passive:true});
+pv.addEventListener("click",function(){to(at-1)});
+nt.addEventListener("click",function(){to(at+1)});
+t.addEventListener("keydown",function(e){if(e.key==="ArrowLeft"){e.preventDefault();to(at-1)}else if(e.key==="ArrowRight"){e.preventDefault();to(at+1)}});
+window.addEventListener("resize",function(){t.scrollLeft=at*t.clientWidth});
+});
+
 /* Gallery photo viewer */
 var figs=document.querySelectorAll(".g figure");
 var SO=document.documentElement.lang==="so";
