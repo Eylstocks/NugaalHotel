@@ -100,6 +100,20 @@ main h2::after,.pagehead h1::after,.about h1::after{content:"";display:block;wid
 .upsell a{color:var(--amber-ink);font-weight:700}
 .room img,.team img,.about img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:6px}
 
+/* Room photos: swipe on phones, arrows on larger screens */
+.rs{position:relative;min-width:0;border-radius:6px;overflow:hidden}
+.rs-t{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline:0}
+.rs-t::-webkit-scrollbar{display:none}
+.rs .rs-t img{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;border-radius:0}
+.rs-t:focus-visible{outline:3px solid var(--amber);outline-offset:-3px}
+.rs-b{display:none;position:absolute;top:50%;margin-top:-22px;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:rgba(18,23,29,.55);color:#fff;font-size:28px;line-height:1;cursor:pointer}
+.rs-b:hover{background:rgba(18,23,29,.8)}
+.rs-b:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.rs-p{left:12px}.rs-n{right:12px}
+.rs-d{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);display:flex;gap:7px;padding:7px 10px;border-radius:12px;background:rgba(18,23,29,.55);pointer-events:none}
+.rs-d i{width:8px;height:8px;border-radius:4px;background:rgba(255,255,255,.65);transition:width .25s,background .25s}
+.rs-d i.on{width:20px;background:var(--amber)}
+
 /* Facility cards */
 .fac{list-style:none;margin:0;padding:0;display:grid;gap:14px}
 .fac li{padding:20px;border:1px solid rgba(255,255,255,.14);border-radius:10px;background:rgba(255,255,255,.05)}
@@ -234,7 +248,7 @@ a.call[href^="tel:"]{display:none}
 .team,.about{grid-template-columns:1fr 1fr;gap:36px}
 .facts{grid-template-columns:repeat(2,1fr)}
 .lb-p{left:24px}.lb-n{right:24px}
-.hs{display:grid}
+.hs,.rs-b{display:grid}
 }
 @media (prefers-reduced-motion:reduce){
 html{scroll-behavior:auto}
