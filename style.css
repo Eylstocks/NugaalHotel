@@ -244,7 +244,7 @@ a.call[href^="tel:"]{display:none}
 .room{grid-template-columns:minmax(0,480px) 1fr;gap:32px;align-items:center}
 .room img,.team img,.about img{aspect-ratio:16/10}
 .fac,.near{grid-template-columns:repeat(3,1fr);gap:18px}
-.g{grid-template-columns:repeat(4,1fr)}
+.g{grid-template-columns:repeat(3,1fr);gap:18px}
 .team,.about{grid-template-columns:1fr 1fr;gap:36px}
 .facts{grid-template-columns:repeat(2,1fr)}
 .lb-p{left:24px}.lb-n{right:24px}
