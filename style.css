@@ -248,6 +248,12 @@ main .mask h2{margin:0}
 .intro{position:absolute;inset:0;margin:0;display:flex;align-items:center;pointer-events:none}
 .intro .wrap{width:100%}
 .card{width:min(400px,42vw);padding:34px 32px;pointer-events:auto}
+/* See-through text box on computers: change .7 to adjust (1 = solid white) */
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+.card{background:rgba(255,253,248,.7);-webkit-backdrop-filter:blur(14px) brightness(1.12);backdrop-filter:blur(14px) brightness(1.12);border-color:rgba(255,255,255,.65);box-shadow:0 8px 28px rgba(60,45,15,.12)}
+.intro .lead,.intro .hl{color:#2b333d}
+.intro .hl strong{color:#6b4705}
+}
 .intro h1{font-size:clamp(26px,2.6vw,35px)}
 .dnav{display:flex;gap:6px;margin-left:auto;margin-right:14px}
 .dnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;color:var(--ink);text-decoration:none;font-weight:600}
