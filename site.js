@@ -21,7 +21,7 @@ each(document.querySelectorAll("main section .wrap>*"),function(el){io.observe(e
 var sl=document.getElementById("slides");
 if(sl){
 var sims=sl.querySelectorAll("img"),dots=document.querySelectorAll(".dots button"),cur=0;
-var loadAll=function(){each(sims,function(im){var s=im.getAttribute("data-src");if(s){im.src=s;im.removeAttribute("data-src")}})};
+var loadAll=function(){each(sl.querySelectorAll("source[data-srcset]"),function(q){q.srcset=q.getAttribute("data-srcset");q.removeAttribute("data-srcset")});each(sims,function(im){var s=im.getAttribute("data-src");if(s){im.src=s;im.removeAttribute("data-src")}})};
 if(document.readyState==="complete"){loadAll()}else{window.addEventListener("load",loadAll)}
 var go=function(k){loadAll();k=(k+sims.length)%sims.length;sl.scrollTo({left:k*sl.clientWidth,behavior:still?"auto":"smooth"})};
 sl.addEventListener("scroll",function(){loadAll();var k=Math.round(sl.scrollLeft/sl.clientWidth);if(k!==cur){cur=k;each(dots,function(b,j){b.setAttribute("aria-current",j===k?"true":"false")})}},{passive:true});
