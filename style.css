@@ -59,7 +59,7 @@ main .wa,#bk-form .wa{border-color:var(--edge)}
 .hs{display:none;position:absolute;bottom:28px;z-index:2;place-items:center;width:48px;height:48px;border:0;border-radius:50%;background:rgba(255,253,248,.94);color:var(--ink);font-size:30px;line-height:1;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.2)}
 .hs:hover{background:var(--amber)}
 .hs:focus-visible,.dots button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
-.hs-p{right:84px}.hs-n{right:24px}
+.hs-p{left:24px}.hs-n{left:84px}
 .dots{position:absolute;left:50%;top:calc(var(--hh) - 74px);transform:translateX(-50%);z-index:2;display:flex;padding:0 6px;border-radius:14px;background:rgba(255,253,248,.9)}
 .dots button{display:grid;place-items:center;width:28px;height:28px;padding:0;border:0;background:none;cursor:pointer}
 .dots button::before{content:"";display:block;width:8px;height:8px;border-radius:4px;background:#8f8167;transition:width .25s,background .25s}
@@ -246,12 +246,13 @@ main .mask h2{margin:0}
 .topbar .wrap,header .wrap,.intro .wrap{max-width:1240px}
 .hero{--hh:clamp(540px,76vh,720px);padding-bottom:0}
 .slides img{object-position:50% 25%}
-.slides .hero-night{object-position:50% 12%}
-.slides .hero-day-wide{object-position:0 18%}
+.slides .hero-night{object-position:50% 10%}
+.slides .hero-lobby{object-position:85% 75%}
+.slides .hero-day-wide{object-position:64% 18%}
 .vis .rs-t img{aspect-ratio:16/9}
-.dots{top:auto;left:auto;right:148px;bottom:38px;transform:none}
+.dots{top:auto;left:148px;bottom:38px;transform:none}
 .intro{position:absolute;inset:0;margin:0;display:flex;align-items:center;pointer-events:none}
-.intro .wrap{width:100%}
+.intro .wrap{width:100%;display:flex;justify-content:flex-end}
 .card{width:min(400px,42vw);padding:34px 32px;pointer-events:auto}
 /* See-through text box on computers: change .7 to adjust (1 = solid white) */
 @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
