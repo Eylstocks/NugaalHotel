@@ -244,22 +244,21 @@ main .mask h2{margin:0}
 @media (min-width:760px){
 .topbar{display:block}
 .topbar .wrap,header .wrap,.intro .wrap{max-width:1240px}
-.hero{--hh:clamp(540px,76vh,720px);padding-bottom:0}
-.slides img{object-position:50% 25%}
-.slides .hero-night{object-position:25% 66%}
-.slides .hero-lobby{object-position:85% 75%}
-.slides .hero-front{object-position:44% 34%}
+.hero{--hh:clamp(420px,calc(100vh - 228px),720px);padding-bottom:0}
+.slides img{object-position:50% 50%}
+.slides .hero-front{object-position:40% 30%}
+.slides .hero-night{object-position:25% 55%}
 .vis .rs-t img{aspect-ratio:16/9}
-.dots{top:auto;left:148px;bottom:38px;transform:none}
-.intro{position:absolute;inset:0;margin:0;display:flex;align-items:center;pointer-events:none}
-.intro .wrap{width:100%;display:flex;justify-content:flex-end}
-.card{width:min(400px,42vw);padding:34px 32px;pointer-events:auto}
-/* See-through text box on computers: change .7 to adjust (1 = solid white) */
-@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
-.card{background:rgba(255,253,248,.7);-webkit-backdrop-filter:blur(14px) brightness(1.12);backdrop-filter:blur(14px) brightness(1.12);border-color:rgba(255,255,255,.65);box-shadow:0 8px 28px rgba(60,45,15,.12)}
-.intro .lead,.intro .hl{color:#2b333d}
-.intro .hl strong{color:#6b4705}
-}
+.hs{bottom:auto;top:calc(var(--hh) - 76px)}
+.dots{top:calc(var(--hh) - 66px);left:148px;transform:none}
+/* Text strip below the photo */
+.intro{margin:0;background:#fffdf8;border-bottom:1px solid var(--line)}
+.card{display:grid;grid-template-columns:1fr auto auto;gap:4px 36px;align-items:center;padding:24px 0;background:none;border:0;border-radius:0;box-shadow:none}
+.card h1{grid-column:1;grid-row:1}
+.card h1 br{display:none}
+.card .lead{grid-column:1;grid-row:2;margin:0}
+.card .hl{grid-column:2;grid-row:1/3;margin:0}
+.card .cta{grid-column:3;grid-row:1/3}
 .intro h1{font-size:clamp(26px,2.6vw,35px)}
 .dnav{display:flex;gap:6px;margin-left:auto;margin-right:14px}
 .dnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;color:var(--ink);text-decoration:none;font-weight:600}
