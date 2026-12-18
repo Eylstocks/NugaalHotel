@@ -248,7 +248,7 @@ main .mask h2{margin:0}
 .slides img{object-position:50% 25%}
 .slides .hero-night{object-position:50% 10%}
 .slides .hero-lobby{object-position:85% 75%}
-.slides .hero-day-wide{object-position:64% 18%}
+.slides .hero-front{object-position:64% 10%}
 .vis .rs-t img{aspect-ratio:16/9}
 .dots{top:auto;left:148px;bottom:38px;transform:none}
 .intro{position:absolute;inset:0;margin:0;display:flex;align-items:center;pointer-events:none}
