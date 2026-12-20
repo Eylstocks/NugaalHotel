@@ -14,15 +14,15 @@
 #   Lines starting with # are ignored.
 
 TAB: Breakfast | Quraac
-SECTION: Breakfast favourites | Quraacda la jecel yahay
+SECTION: Breakfast favorites | Quraacda la jecel yahay
 Pancakes with honey | 2 | Malawax malab leh
 French toast with honey and fruit | 4 | Rooti Faransiis ah oo malab iyo miro leh
 Waffle with honey and fruit | 4 | Waffle malab iyo miro leh
-Meat liver | 6 | Beer
-Meat kidney | 5 | Kelli
+Liver | 6 | Beer
+Kidney | 5 | Kelli
 Organic Somali canjeero | 2.5 | Canjeero Soomaali ah oo dabiici ah
 Organic porridge with honey | 2.5 | Boorash dabiici ah oo malab leh
-SECTION: Eggs the way you like | Ukunta sidaad u jeceshahay
+SECTION: Eggs the way you like them | Ukunta sidaad u jeceshahay
 Spanish omelette | 4 | Omlet Isbaanish ah
 Scrambled eggs (shakshuka) | 4 | Ukun la walaaqay (shakshuka)
 Plain omelette | 4 | Omlet caadi ah
@@ -32,7 +32,7 @@ TAB: Lunch | Qado
 SECTION: Main dishes | Cuntooyinka waaweyn
 Suqaar geel | 6.5 | Suqaar geel
 Goat roos | 8.5 | Roos ri'
-Lamb meat | 8.5 | Hilib wan
+Lamb | 8.5 | Hilib wan
 Fish scallops | 6.5 | Kalluun scallops
 Grilled fish fillet | 6.5 | Kalluun la dubay
 Chinese stir-fried fish | 7 | Kalluun la shiilay oo Shiinees ah
@@ -41,7 +41,7 @@ NOTE: Served with rice, ugali, pasta or chapati. | Waxaa lagu bixiyaa bariis, ug
 SECTION: Curry dishes | Kari
 Fish curry | 6.5 | Kari kalluun
 Chicken curry | 6.5 | Kari digaag
-Lamb meat curry | 9 | Kari hilib wan
+Lamb curry | 9 | Kari hilib wan
 NOTE: Served with rice, ugali, pasta or chapati. | Waxaa lagu bixiyaa bariis, ugali, baasto ama sabaayad.
 SECTION: Sides and snacks | Cuntooyin dhinac iyo cunto fudud
 Mashed sweet potatoes | 2.5 | Baradho macaan oo la burburiyay
