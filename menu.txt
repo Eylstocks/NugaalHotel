@@ -1,136 +1,114 @@
-# NUGAAL HOTEL MENU (English and Somali)
-# One file for both languages. Change a price once and both menus update.
-#
-# How to edit:
-#   TAB: English name | Somali name
-#        Starts a new tab. Its photo is images/menu/<english-name>.jpg
-#        for example "Hot drinks" uses images/menu/hot-drinks.jpg
-#   SECTION: English name | Somali name
-#        Starts a group inside a tab
-#   English item name | price | Somali item name
-#        Price in US dollars, numbers only (2, 2.5, 0.8)
-#   NOTE: English note | Somali note
-#        A small line shown under the section above it
-#   Lines starting with # are ignored.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fffdf8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
+<title>Menu | Nugaal Hotel Restaurant and Coffee Shop, Garowe</title>
+<meta name="description" content="Breakfast, lunch, dinner, and hot and cold drinks at Nugaal Hotel in central Garowe. Open to everyone.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Menu | Nugaal Hotel Restaurant and Coffee Shop, Garowe">
+<meta property="og:description" content="Breakfast, lunch, dinner, and hot and cold drinks at Nugaal Hotel in central Garowe. Open to everyone.">
+<link rel="icon" type="image/png" href="images/logo-mark.png">
+<link rel="stylesheet" href="style.css?v=11">
+<script src="site.js?v=4" defer></script>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Central Garowe · Reception open 24 hours</span><b>+252 905 777 722</b></div></div>
+<header>
+<div class="wrap bar">
+<a class="brand" href="index.html"><img src="images/logo-mark.png" alt="" width="29" height="40"><span class="bn">Nugaal Hotel</span></a>
+<nav class="dnav" aria-label="Main menu"><a href="index.html">Home</a><a href="about.html">About us</a><a href="index.html#rooms">Rooms</a><a href="menu.html" aria-current="page">Menu</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact us</a></nav>
+<div class="actions">
+<a class="btn wa" href="https://wa.me/252905777722?text=Hello%20Nugaal%20Hotel%2C%0A%0AI%20would%20like%20to%20ask%20about%20a%20room." target="_blank" rel="noopener"><span class="long">Chat on </span>WhatsApp</a>
+<details class="mnav"><summary aria-label="Menu"><span></span></summary>
+<div class="panel"><a href="index.html">Home</a><a href="about.html">About us</a><a href="index.html#rooms">Rooms</a><a href="menu.html" aria-current="page">Menu</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact us</a><a href="tel:+252905777722">Call us</a></div>
+</details>
+</div>
+</div>
+</header>
+<main id="top">
+<section class="pagehead"><div class="wrap">
+<p class="eyebrow">Restaurant and coffee shop</p>
+<h1>Our menu</h1>
+<p>Open to everyone, hotel guests and visitors.</p>
+</div></section>
 
-TAB: Breakfast | Quraac
-SECTION: Breakfast favourites | Quraacda la jecel yahay
-Pancakes with honey | 2 | Malawax malab leh
-French toast with honey and fruit | 4 | Rooti Faransiis ah oo malab iyo miro leh
-Waffle with honey and fruit | 4 | Waffle malab iyo miro leh
-Meat liver | 6 | Beer
-Meat kidney | 5 | Kelli
-Organic Somali canjeero | 2.5 | Canjeero Soomaali ah oo dabiici ah
-Organic porridge with honey | 2.5 | Boorash dabiici ah oo malab leh
-SECTION: Eggs the way you like | Ukunta sidaad u jeceshahay
-Spanish omelette | 4 | Omlet Isbaanish ah
-Scrambled eggs (shakshuka) | 4 | Ukun la walaaqay (shakshuka)
-Plain omelette | 4 | Omlet caadi ah
-NOTE: All breakfast dishes come with tea and water. | Quraac kasta waxaa la socda shaah iyo biyo.
+<nav class="mtabs" id="mtabs" aria-label="Menu sections"><div class="wrap" id="mtab-list"></div></nav>
 
-TAB: Lunch | Qado
-SECTION: Main dishes | Cuntooyinka waaweyn
-Suqaar geel | 6.5 | Suqaar geel
-Goat roos | 8.5 | Roos ri'
-Lamb meat | 8.5 | Hilib wan
-Fish scallops | 6.5 | Kalluun scallops
-Grilled fish fillet | 6.5 | Kalluun la dubay
-Chinese stir-fried fish | 7 | Kalluun la shiilay oo Shiinees ah
-American classic fish | 8 | Kalluun Maraykan ah
-NOTE: Served with rice, ugali, pasta or chapati. | Waxaa lagu bixiyaa bariis, ugali, baasto ama sabaayad.
-SECTION: Curry dishes | Kari
-Fish curry | 6.5 | Kari kalluun
-Chicken curry | 6.5 | Kari digaag
-Lamb meat curry | 9 | Kari hilib wan
-NOTE: Served with rice, ugali, pasta or chapati. | Waxaa lagu bixiyaa bariis, ugali, baasto ama sabaayad.
-SECTION: Sides and snacks | Cuntooyin dhinac iyo cunto fudud
-Mashed sweet potatoes | 2.5 | Baradho macaan oo la burburiyay
-Pasta | 2 | Baasto
-Fish nuggets | 6 | Nugget kalluun
-Chicken nuggets | 6 | Nugget digaag
-Fish fingers | 6.5 | Fish fingers (kalluun)
-Spinach | 2 | Isbinaaj
-Chapati | 2 | Sabaayad
-Pancake | 2 | Malawax
-Baked beans | 3 | Digir la dubay
-Boiled egg | 1 | Ukun la kariyay
-Egg wrap | 5 | Rooti ukun ku duuban
-Chicken legs | 9 | Lugaha digaagga
-Masala chips | 3.5 | Baradho masala
-French fries | 3 | Baradho shiilan
-Plain ugali | 2 | Ugali caadi ah
+<section class="mbody"><div class="wrap">
+<div id="menu" data-lang="en" data-src="menu.txt" data-img="images/menu/" data-at=" at Nugaal Hotel" data-fail="The menu could not load. Please message us on WhatsApp for today's menu."><p class="mmsg">Loading the menu…</p></div>
+<noscript><p class="mmsg">To see our menu, please message us on WhatsApp at +252 905 777 722.</p></noscript>
+<p class="mfine">Prices may change. Our staff will confirm when you order.</p>
+<div class="mask">
+<h2>Want to order or reserve a table?</h2>
+<a class="btn wa" href="https://wa.me/252905777722?text=Hello%20Nugaal%20Hotel%2C%0A%0AI%20would%20like%20to%20order%20or%20reserve%20a%20table." target="_blank" rel="noopener">Message us on WhatsApp</a>
+</div>
+</div></section>
+</main>
 
-TAB: Dinner | Casho
-SECTION: Shawarma | Shawarma
-Chicken shawarma | 4.5 | Shawarma digaag
-Fish shawarma | 4.5 | Shawarma kalluun
-Meat shawarma | 5 | Shawarma hilib
-NOTE: Served with fries. | Waxaa la socda baradho shiilan.
-SECTION: Signature sandwiches | Sandwichyada gaarka ah
-Meat sandwich | 4 | Sandwich hilib
-Chicken sandwich | 4 | Sandwich digaag
-Fish sandwich | 4 | Sandwich kalluun
-SECTION: Classic burgers | Burger
-Chicken burger | 5 | Burger digaag
-Meat burger | 5 | Burger hilib
-Fish burger | 5 | Burger kalluun
-NOTE: Served with fries. | Waxaa la socda baradho shiilan.
-SECTION: Soup of the day | Maraqa maanta
-Soup of the day | 2.5 | Maraqa maanta
-NOTE: Ask our staff for today's soup. | Shaqaalahayaga weydii maraqa maanta.
-SECTION: Salads | Saladh
-Chicken salad | 4 | Saladh digaag
-Tuna salad | 3.5 | Saladh tuuna
-Fish salad | 4 | Saladh kalluun
-Garden salad | 2.5 | Saladh khudaar
-SECTION: Extras | Waxyaabo dheeri ah
-Tuna | 2 | Tuuna
-Cheese | 0.8 | Farmaajo
-Bread | 0.5 | Rooti
-Egg | 1 | Ukun
-Honey | 0.5 | Malab
-Banana | 0.5 | Muus
-
-TAB: Hot drinks | Cabbitaan kulul
-SECTION: Tea and coffee | Shaah iyo kafee
-Black tea | 1.2 | Shaah bigays
-Milk tea | 1.3 | Shaah caano leh
-Milk tea with caramel | 1.4 | Shaah caano leh oo karamel ah
-Café latte | 1.5 | Café latte
-Café latte with caramel | 1.8 | Café latte karamel
-Cappuccino | 1.5 | Cappuccino
-Cappuccino with caramel | 1.8 | Cappuccino karamel
-Espresso | 1.2 | Espresso
-Americano | 1.2 | Americano
-SECTION: Chocolate and caramel | Shukulaato iyo karamel
-Hot chocolate | 2 | Shukulaato kulul
-Hot caramel | 2 | Karamel kulul
-
-TAB: Cold drinks | Cabbitaan qabow
-SECTION: Iced teas | Shaah qabow
-Lemon iced tea | 2.5 | Shaah qabow oo liin leh
-Passion lemon iced tea | 2.5 | Shaah qabow oo passion iyo liin leh
-Peach iced tea | 2.5 | Shaah qabow oo khoox leh
-SECTION: Iced coffee and chocolate | Kafee iyo shukulaato qabow
-Iced caramel latte | 2.5 | Latte qabow oo karamel ah
-Iced vanilla latte | 2.5 | Latte qabow oo vanilla ah
-Iced Americano | 2.5 | Americano qabow
-Iced chocolate | 2.5 | Shukulaato qabow
-SECTION: Fresh juices | Casiir cusub
-Watermelon | 2.5 | Xabxab
-Papaya | 2.5 | Babaay
-Sweet melon | 2.5 | Qare
-Mango | 2.5 | Cambe
-Banana milk | 2.5 | Muus iyo caano
-Mango milk | 2.5 | Cambe iyo caano
-Sweet melon milk | 2.5 | Qare iyo caano
-Papaya milk | 2.5 | Babaay iyo caano
-Strawberry milk cocktail | 2.5 | Istaroberi iyo caano
-Fresh orange juice and lemonade | 2.5 | Casiir liin macaan iyo lemonade
-Blended orange juice and lemonade | 2.5 | Liin macaan la shiiday iyo lemonade
-Karkade (hibiscus) | 2.5 | Karkade
-SECTION: Mojitos | Mojito
-Mango passion | 2.5 | Mojito cambe iyo passion
-Cherry | 2.5 | Mojito cherry
-Strawberry | 2.5 | Mojito istaroberi
-Peach | 2.5 | Mojito khoox
+<footer>
+<img src="images/logo-full.png" alt="Nugaal Hotel logo" width="150" height="268">
+<nav aria-label="Footer"><a href="index.html">Home</a><a href="about.html">About us</a><a href="index.html#rooms">Rooms</a><a href="menu.html">Menu</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact us</a></nav>
+<div>Garowe, Puntland, Somalia</div>
+<div>© Nugaal Hotel</div>
+</footer>
+<script>
+(function(){
+var box=document.getElementById("menu"),bar=document.getElementById("mtab-list"),nav=document.getElementById("mtabs");
+function el(t,c,x){var e=document.createElement(t);if(c){e.className=c}if(x){e.textContent=x}return e}
+function slug(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
+function money(v){var n=parseFloat(v);if(isNaN(n)){return v}return "$"+(n%1===0?n:n.toFixed(2))}
+var D=box.dataset,so=D.lang==="so";
+function pick(v){var p=v.split("|");return ((so&&p[1]&&p[1].trim())||p[0]).trim()}
+function fail(){box.innerHTML="";box.appendChild(el("p","mmsg",D.fail))}
+fetch(D.src,{cache:"no-cache"}).then(function(r){if(!r.ok){throw 0}return r.text()}).then(function(txt){
+var tabs=[],tab=null,sec=null;
+txt.split(/\r?\n/).forEach(function(line){
+line=line.trim();
+if(!line||line.charAt(0)==="#"){return}
+var m=line.match(/^(TAB|SECTION|NOTE)\s*:\s*(.+)$/i);
+if(m){var k=m[1].toUpperCase(),v=m[2].trim();
+if(k==="TAB"){tab={name:pick(v),id:slug(v.split("|")[0]),secs:[]};tabs.push(tab);sec=null}
+else if(k==="SECTION"&&tab){sec={name:pick(v),items:[],notes:[]};tab.secs.push(sec)}
+else if(k==="NOTE"&&sec){sec.notes.push(pick(v))}
+return}
+if(!sec){return}
+var p=line.split("|");sec.items.push({name:((so&&p[2]&&p[2].trim())||p[0]).trim(),price:(p[1]||"").trim()});
+});
+if(!tabs.length){fail();return}
+box.innerHTML="";var btns=[],panels=[];
+tabs.forEach(function(t,i){
+var b=el("a","mtab",t.name);b.href="#"+t.id;b.setAttribute("role","tab");bar.appendChild(b);btns.push(b);
+var pn=el("div","mpanel");pn.id=t.id;pn.setAttribute("role","tabpanel");
+var im=el("img","mphoto");im.alt=t.name+D.at;im.loading="lazy";im.onerror=function(){im.remove()};im.src=D.img+t.id+".jpg";pn.appendChild(im);
+t.secs.forEach(function(s){
+var g=el("div","mgrp");pn.appendChild(g);
+g.appendChild(el("h2","msec",s.name));
+var ul=el("ul","mlist");
+s.items.forEach(function(it){var li=el("li");li.appendChild(el("span","mn",it.name));li.appendChild(el("span","md"));li.appendChild(el("span","mp",it.price?money(it.price):""));ul.appendChild(li)});
+g.appendChild(ul);
+s.notes.forEach(function(n){g.appendChild(el("p","mnote",n))});
+});
+box.appendChild(pn);panels.push(pn);
+});
+bar.setAttribute("role","tablist");
+function show(id,jump){
+var k=0;tabs.forEach(function(t,i){if(t.id===id){k=i}});
+btns.forEach(function(b,i){b.setAttribute("aria-selected",i===k?"true":"false")});
+panels.forEach(function(p,i){p.hidden=i!==k});
+btns[k].scrollIntoView({block:"nearest",inline:"center"});
+if(jump&&nav.getBoundingClientRect().top<=80){window.scrollTo({top:nav.offsetTop-64})}
+}
+btns.forEach(function(b,i){b.addEventListener("click",function(e){e.preventDefault();history.replaceState(null,"","#"+tabs[i].id);show(tabs[i].id,true)})});
+show(location.hash.slice(1),false);
+window.addEventListener("hashchange",function(){show(location.hash.slice(1),true)});
+}).catch(fail);
+})();
+</script>
+</body>
+</html>
