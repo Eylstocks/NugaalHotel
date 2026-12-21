@@ -207,7 +207,10 @@ dialog::backdrop{background:rgba(10,14,19,.7)}
 .mtab:nth-child(n+4){grid-column:span 3}
 .mtab[aria-selected="true"]{background:var(--amber);border-color:var(--amber);color:var(--wa-ink)}
 .mbody{padding-top:24px}
-.mphoto{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;margin:0 0 8px}
+.mphotos{display:flex;gap:10px;margin:0 0 8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.mphotos::-webkit-scrollbar{display:none}
+.mphoto{display:block;flex:0 0 100%;min-width:0;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;scroll-snap-align:start}
+.mphotos.many .mphoto{flex-basis:86%}
 main h2.msec{font:700 13px system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--amber-ink);margin:28px 0 6px}
 main h2.msec::after{display:none}
 .mlist{list-style:none;margin:0;padding:0}
@@ -225,7 +228,9 @@ main .mask h2::after{display:none}
 .mtabs .wrap{display:flex;justify-content:center}
 .mtab{padding:0 18px;font-size:15px;min-height:44px}
 .mpanel:not([hidden]){display:grid;grid-template-columns:1fr 1fr;column-gap:48px;align-items:start}
-.mpanel .mphoto{grid-column:1/-1;aspect-ratio:21/9}
+.mpanel .mphotos{grid-column:1/-1;overflow:visible}
+.mpanel .mphoto{flex:1 1 0;aspect-ratio:21/9}
+.mpanel .mphotos.many .mphoto{flex-basis:0;aspect-ratio:16/10}
 .mask{display:flex;align-items:center;justify-content:space-between;gap:20px}
 main .mask h2{margin:0}
 }
