@@ -228,9 +228,9 @@ main .mask h2::after{display:none}
 .mtabs .wrap{display:flex;justify-content:center}
 .mtab{padding:0 18px;font-size:15px;min-height:44px}
 .mpanel:not([hidden]){display:grid;grid-template-columns:1fr 1fr;column-gap:48px;align-items:start}
-.mpanel .mphotos{grid-column:1/-1;overflow:visible}
-.mpanel .mphoto{flex:1 1 0;aspect-ratio:21/9}
-.mpanel .mphotos.many .mphoto{flex-basis:0;aspect-ratio:16/10}
+.mpanel .mphotos{grid-column:1/-1;overflow:visible;justify-content:center}
+.mpanel .mphoto{flex:0 1 760px;aspect-ratio:16/9}
+.mpanel .mphotos.many .mphoto{flex:1 1 0}
 .mask{display:flex;align-items:center;justify-content:space-between;gap:20px}
 main .mask h2{margin:0}
 }
