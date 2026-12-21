@@ -14,7 +14,7 @@
 <meta property="og:title" content="Menu | Nugaal Hotel Restaurant and Coffee Shop, Garowe">
 <meta property="og:description" content="Breakfast, lunch, dinner, and hot and cold drinks at Nugaal Hotel in central Garowe. Open to everyone.">
 <link rel="icon" type="image/png" href="images/logo-mark.png">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 <script src="site.js?v=4" defer></script>
 </head>
 <body>
@@ -85,7 +85,9 @@ box.innerHTML="";var btns=[],panels=[];
 tabs.forEach(function(t,i){
 var b=el("a","mtab",t.name);b.href="#"+t.id;b.setAttribute("role","tab");bar.appendChild(b);btns.push(b);
 var pn=el("div","mpanel");pn.id=t.id;pn.setAttribute("role","tabpanel");
-var im=el("img","mphoto");im.alt=t.name+D.at;im.loading="lazy";im.onerror=function(){im.remove()};im.src=D.img+t.id+".jpg";pn.appendChild(im);
+/* Up to 3 photos per tab: breakfast.jpg, breakfast-2.jpg, breakfast-3.jpg */
+var ph=el("div","mphotos many");pn.appendChild(ph);
+["","-2","-3"].forEach(function(x){var im=el("img","mphoto");im.alt=t.name+D.at;im.loading="lazy";im.onerror=function(){im.remove();ph.classList.toggle("many",ph.children.length>1);if(!ph.children.length){ph.remove()}};im.src=D.img+t.id+x+".jpg";ph.appendChild(im)});
 t.secs.forEach(function(s){
 var g=el("div","mgrp");pn.appendChild(g);
 g.appendChild(el("h2","msec",s.name));
